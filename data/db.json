@@ -1,0 +1,1243 @@
+{
+  "users": [
+    {
+      "id": "user-admin",
+      "name": "Kagzi Collection Administrator",
+      "email": "admin@kagzicollection.com",
+      "phone": "+1 (555) 100-0001",
+      "role": "admin",
+      "addresses": [
+        {
+          "id": "addr-1",
+          "fullName": "Eleanor Vance",
+          "phone": "+1 (555) 234-8901",
+          "street": "742 Evergreen Terrace",
+          "apartment": "Suite 400",
+          "city": "Beverly Hills",
+          "state": "CA",
+          "postalCode": "90210",
+          "country": "United States",
+          "isDefault": true
+        }
+      ],
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "isActive": true,
+      "totalSpent": 0,
+      "orderCount": 0,
+      "passwordHash": "70c218e3da576f400771cd5f1a8f05082dcf18ec4cd3a533970351a7a3175a66516aed5b8cc4f72af8e2e9ae8b32d30155ac8af9a62e95b33c0353ffcc83b504",
+      "salt": "59f4e565d4cd458bdc724f0cf9883c10"
+    },
+    {
+      "id": "user-customer",
+      "name": "Eleanor Vance",
+      "email": "customer@kagzicollection.com",
+      "phone": "+1 (555) 234-8901",
+      "role": "customer",
+      "addresses": [
+        {
+          "id": "addr-1",
+          "fullName": "Eleanor Vance",
+          "phone": "+1 (555) 234-8901",
+          "street": "742 Evergreen Terrace",
+          "apartment": "Suite 400",
+          "city": "Beverly Hills",
+          "state": "CA",
+          "postalCode": "90210",
+          "country": "United States",
+          "isDefault": true
+        }
+      ],
+      "createdAt": "2026-01-10T00:00:00.000Z",
+      "isActive": true,
+      "totalSpent": 51000,
+      "orderCount": 2,
+      "passwordHash": "5ae9743195fd41069fdd1ec279ea820281d88a8a9379ed1608584c0a085d2a2fb3aa89a9b3b9834a0847f790fd5af45fb1c247cdf469773f62420d63656663ae",
+      "salt": "fe7e71b0f34994083f7555b206411e80"
+    }
+  ],
+  "managers": [
+    {
+      "id": "manager-1",
+      "name": "Jean-Luc Moreau",
+      "email": "manager@kagzicollection.com",
+      "phone": "+1 (555) 789-0123",
+      "role": "manager",
+      "isActive": true,
+      "permissions": {
+        "canViewProducts": true,
+        "canAddProducts": true,
+        "canEditProducts": true,
+        "canViewOrders": true,
+        "canUpdateOrderStatus": true,
+        "canViewInventory": true,
+        "canApproveCancellations": false,
+        "canDeleteReviews": false
+      },
+      "createdAt": "2026-01-15T00:00:00.000Z",
+      "passwordHash": "afff083458db773bf98772a5f49f3cb3ab717b5ce40f812bc59c0724b648e956448feb5928b9a0f3b3018b68c96472737a3a40cfa5b64ba43ee2f36337f8708d",
+      "salt": "16ab2d9061727ff46c21ce7e239804a0"
+    }
+  ],
+  "categories": [
+    {
+      "id": "cat-mens-accessories",
+      "name": "Men's Accessories",
+      "slug": "mens-accessories",
+      "description": "Handcrafted full-grain leather wallets and tailored Italian belts forged for timeless elegance.",
+      "image": "/src/assets/images/cat_mens_accessories_1796668629331.jpg",
+      "isActive": true,
+      "subcategories": [
+        {
+          "id": "sub-mens-wallets",
+          "name": "Men's Wallets",
+          "slug": "mens-wallets",
+          "description": "Slim bifold and cardholders crafted from vegetable-tanned leather."
+        },
+        {
+          "id": "sub-mens-belts",
+          "name": "Men's Belts",
+          "slug": "mens-belts",
+          "description": "Reversible and formal full-grain leather belts with champagne brass hardware."
+        }
+      ]
+    },
+    {
+      "id": "cat-fragrance",
+      "name": "Fragrance",
+      "slug": "fragrance",
+      "description": "Niche artisan extraits de parfum, eau de parfum, and botanical body deodorants.",
+      "image": "/src/assets/images/cat_fragrance_1796668628678.jpg",
+      "isActive": true,
+      "subcategories": [
+        {
+          "id": "sub-mens-perfumes",
+          "name": "Men's Perfumes",
+          "slug": "mens-perfumes",
+          "description": "Rich smoky oud, cedarwood, and vetiver blends."
+        },
+        {
+          "id": "sub-ladies-perfumes",
+          "name": "Ladies' Perfumes",
+          "slug": "ladies-perfumes",
+          "description": "Sensual tuberose, damask rose, and powdery amber notes."
+        },
+        {
+          "id": "sub-mens-deodorants",
+          "name": "Men's Deodorants",
+          "slug": "mens-deodorants",
+          "description": "Aluminum-free botanical mineral deodorants infused with noble woods."
+        }
+      ]
+    },
+    {
+      "id": "cat-personal-care",
+      "name": "Personal Care",
+      "slug": "personal-care",
+      "description": "Dermatologically certified premium hygiene and diaper formulations for delicate comfort.",
+      "image": "/src/assets/images/cat_personal_care_1796668629476.jpg",
+      "isActive": true,
+      "subcategories": [
+        {
+          "id": "sub-childrens-diapers",
+          "name": "Children's Diapers",
+          "slug": "childrens-diapers",
+          "description": "Ultra-plush bamboo fiber diapers with 12-hour leak defense for infants and toddlers."
+        },
+        {
+          "id": "sub-adult-diapers",
+          "name": "Adult Diapers",
+          "slug": "adult-diapers",
+          "description": "Discreet, breathable high-absorbency protective briefs for active dignity and comfort."
+        }
+      ]
+    }
+  ],
+  "brands": [
+    {
+      "id": "brand-1",
+      "name": "Maison Vendôme",
+      "slug": "maison-vendome",
+      "description": "Parisian artisanal leather studio established in 1984.",
+      "logo": "/src/assets/images/cat_mens_accessories_1796668629331.jpg",
+      "isActive": true
+    },
+    {
+      "id": "brand-2",
+      "name": "L'Artisan Cuir",
+      "slug": "lartisan-cuir",
+      "description": "Tuscan vegetable-tanned leather essentials with brushed brass.",
+      "logo": "/src/assets/images/cat_mens_accessories_1796668629331.jpg",
+      "isActive": true
+    },
+    {
+      "id": "brand-3",
+      "name": "Aura Botanica",
+      "slug": "aura-botanica",
+      "description": "Niche micro-batch perfumery distilling rare floral absolutes.",
+      "logo": "/src/assets/images/cat_mens_accessories_1796668629331.jpg",
+      "isActive": true
+    },
+    {
+      "id": "brand-4",
+      "name": "Velvet & Amber",
+      "slug": "velvet-and-amber",
+      "description": "High-concentration extraits de parfum crafted in Grasse.",
+      "logo": "/src/assets/images/cat_mens_accessories_1796668629331.jpg",
+      "isActive": true
+    },
+    {
+      "id": "brand-5",
+      "name": "PureCuddle Baby",
+      "slug": "purecuddle-baby",
+      "description": "Pediatrician-developed hypoallergenic organic bamboo infant care.",
+      "logo": "/src/assets/images/cat_mens_accessories_1796668629331.jpg",
+      "isActive": true
+    },
+    {
+      "id": "brand-6",
+      "name": "SereneCare Pure",
+      "slug": "serenecare-pure",
+      "description": "Hospital-grade dermatological wellness briefs with odor lock technology.",
+      "logo": "/src/assets/images/cat_mens_accessories_1796668629331.jpg",
+      "isActive": true
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-wallet-1",
+      "slug": "mens-leather-wallet-vendome",
+      "name": "Maison Bi-Fold Full-Grain Wallet",
+      "brand": "Maison Vendôme",
+      "categoryId": "cat-mens-accessories",
+      "subcategoryId": "sub-mens-wallets",
+      "description": "Sculpted from hand-selected Tuscan calfskin with hand-burnished edges. Features 8 card slots, dual currency divider, and RFID-blocking woven silk lining for discrete security.",
+      "specifications": {
+        "Material": "100% Full-Grain Tuscan Calfskin",
+        "Lining": "RFID-shielded Moire Silk",
+        "Dimensions": "11.5 cm x 9.5 cm x 1.2 cm",
+        "Card Capacity": "8-12 Cards + Bills",
+        "Origin": "Handcrafted in Florence, Italy"
+      },
+      "price": 22100,
+      "discountPrice": 18700,
+      "rating": 4.9,
+      "reviewCount": 1,
+      "stock": 24,
+      "images": [
+        "/src/assets/images/cat_mens_accessories_1796668629331.jpg",
+        "/src/assets/images/cat_mens_accessories_1796668629331.jpg"
+      ],
+      "variants": [
+        {
+          "id": "color",
+          "name": "Leather Tone",
+          "options": [
+            "Espresso Brown",
+            "Cognac Tan",
+            "Midnight Noir"
+          ]
+        }
+      ],
+      "isFeatured": true,
+      "isBestSeller": true,
+      "isNewArrival": false,
+      "isActive": true,
+      "tags": [
+        "luxury leather",
+        "handcrafted",
+        "rfid"
+      ],
+      "createdAt": "2026-01-10T10:00:00.000Z"
+    },
+    {
+      "id": "prod-wallet-2",
+      "slug": "minimalist-alligator-cardholder",
+      "name": "Monogram Cardholder in Saddle Tan",
+      "brand": "L'Artisan Cuir",
+      "categoryId": "cat-mens-accessories",
+      "subcategoryId": "sub-mens-wallets",
+      "description": "Ultra-slim profile engineered for jacket pocket discretion. Four diagonal exterior slots and a central bill chamber with hand-waxed linen stitching.",
+      "specifications": {
+        "Material": "Vegetable-Tanned Buttero Leather",
+        "Profile": "Ultra-slim 4mm thickness",
+        "Card Slots": "4 Exterior + 1 Central",
+        "Origin": "Milan, Italy"
+      },
+      "price": 12325,
+      "rating": 4.8,
+      "reviewCount": 0,
+      "stock": 18,
+      "images": [
+        "/src/assets/images/cat_mens_accessories_1796668629331.jpg",
+        "/src/assets/images/cat_mens_accessories_1796668629331.jpg"
+      ],
+      "variants": [
+        {
+          "id": "color",
+          "name": "Color",
+          "options": [
+            "Saddle Tan",
+            "Dark Chocolate"
+          ]
+        }
+      ],
+      "isFeatured": false,
+      "isBestSeller": false,
+      "isNewArrival": true,
+      "isActive": true,
+      "tags": [
+        "minimalist",
+        "leather",
+        "cardholder"
+      ],
+      "createdAt": "2026-02-01T10:00:00.000Z"
+    },
+    {
+      "id": "prod-belt-1",
+      "slug": "reversible-heritage-leather-belt",
+      "name": "Reversible Heritage Dress Belt",
+      "brand": "Maison Vendôme",
+      "categoryId": "cat-mens-accessories",
+      "subcategoryId": "sub-mens-belts",
+      "description": "A dual-sided marvel rotating effortlessly between Deep Espresso and Rich Cognac. Accented by a brushed champagne-gold solid brass buckle with subtle beveled chamfering.",
+      "specifications": {
+        "Width": "35 mm Formal Width",
+        "Hardware": "Solid Champagne Brass, Brushed PVD",
+        "Construction": "Dual-layer saddle stitched leather",
+        "Reversible": "Yes (Espresso / Cognac)"
+      },
+      "price": 17850,
+      "discountPrice": 15725,
+      "rating": 4.9,
+      "reviewCount": 0,
+      "stock": 30,
+      "images": [
+        "/src/assets/images/cat_mens_accessories_1796668629331.jpg",
+        "/src/assets/images/cat_mens_accessories_1796668629331.jpg"
+      ],
+      "variants": [
+        {
+          "id": "size",
+          "name": "Waist Size",
+          "options": [
+            "32 in / 80 cm",
+            "34 in / 85 cm",
+            "36 in / 90 cm",
+            "38 in / 95 cm"
+          ]
+        }
+      ],
+      "isFeatured": true,
+      "isBestSeller": true,
+      "isNewArrival": false,
+      "isActive": true,
+      "tags": [
+        "belt",
+        "reversible",
+        "brass"
+      ],
+      "createdAt": "2026-01-15T12:00:00.000Z"
+    },
+    {
+      "id": "prod-belt-2",
+      "slug": "textured-nubuck-casual-belt",
+      "name": "Matte Nubuck Artisan Belt",
+      "brand": "L'Artisan Cuir",
+      "categoryId": "cat-mens-accessories",
+      "subcategoryId": "sub-mens-belts",
+      "description": "Velvety top-grain nubuck leather treated with natural oils for a supple hand-feel. Complemented by antiqued silver hardware and subtle edge burnishing.",
+      "specifications": {
+        "Width": "38 mm Smart Casual",
+        "Leather": "Tumbled Italian Nubuck",
+        "Buckle": "Antiqued Nickel Alloy",
+        "Care": "Specialist leather brush"
+      },
+      "price": 14875,
+      "rating": 4.7,
+      "reviewCount": 0,
+      "stock": 15,
+      "images": [
+        "/src/assets/images/cat_mens_accessories_1796668629331.jpg"
+      ],
+      "variants": [
+        {
+          "id": "size",
+          "name": "Waist Size",
+          "options": [
+            "32 in",
+            "34 in",
+            "36 in",
+            "38 in"
+          ]
+        }
+      ],
+      "isFeatured": false,
+      "isBestSeller": false,
+      "isNewArrival": true,
+      "isActive": true,
+      "tags": [
+        "nubuck",
+        "casual luxury"
+      ],
+      "createdAt": "2026-02-14T09:00:00.000Z"
+    },
+    {
+      "id": "prod-perf-men-1",
+      "slug": "oud-santal-extrait-de-parfum",
+      "name": "Oud Santal Extrait de Parfum",
+      "brand": "Velvet & Amber",
+      "categoryId": "cat-fragrance",
+      "subcategoryId": "sub-mens-perfumes",
+      "description": "A sovereign masculine signature opening with smoky cardamom and Sichuan pepper, evolving into an opulent heart of aged Cambodian oud, Mysore sandalwood, and ambergris.",
+      "specifications": {
+        "Concentration": "Extrait de Parfum (30% Oil)",
+        "Top Notes": "Cardamom, Smoked Incense, Bergamot",
+        "Heart Notes": "Wild Oud, Mysore Sandalwood, Papyrus",
+        "Base Notes": "Ambergris, Bourbon Vanilla, Tonka",
+        "Sillage": "Intimate to Enveloping, 14+ Hours"
+      },
+      "price": 27200,
+      "discountPrice": 23800,
+      "rating": 5,
+      "reviewCount": 1,
+      "stock": 19,
+      "images": [
+        "/src/assets/images/cat_fragrance_1796668628678.jpg",
+        "/src/assets/images/cat_fragrance_1796668628678.jpg"
+      ],
+      "variants": [
+        {
+          "id": "volume",
+          "name": "Volume",
+          "options": [
+            "50 ml / 1.7 fl oz",
+            "100 ml / 3.4 fl oz"
+          ]
+        }
+      ],
+      "isFeatured": true,
+      "isBestSeller": true,
+      "isNewArrival": false,
+      "isActive": true,
+      "tags": [
+        "oud",
+        "perfume",
+        "niche"
+      ],
+      "createdAt": "2026-01-08T14:00:00.000Z"
+    },
+    {
+      "id": "prod-perf-men-2",
+      "slug": "vetiver-noir-eau-de-parfum",
+      "name": "Vétiver Céleste Eau de Parfum",
+      "brand": "Aura Botanica",
+      "categoryId": "cat-fragrance",
+      "subcategoryId": "sub-mens-perfumes",
+      "description": "Crisp Haitian vetiver electrified with sparkling grapefruit zest, pink peppercorn, and an earthy damp cedarwood accord. Modern aristocratic freshness.",
+      "specifications": {
+        "Concentration": "Eau de Parfum (22%)",
+        "Top Notes": "Grapefruit, Pink Pepper, Elemi",
+        "Heart Notes": "Haitian Vetiver, Geranium, Atlas Cedar",
+        "Base Notes": "Oakmoss, Benzoin, Patchouli"
+      },
+      "price": 18275,
+      "rating": 4.8,
+      "reviewCount": 0,
+      "stock": 22,
+      "images": [
+        "/src/assets/images/cat_fragrance_1796668628678.jpg"
+      ],
+      "variants": [
+        {
+          "id": "volume",
+          "name": "Volume",
+          "options": [
+            "50 ml",
+            "100 ml"
+          ]
+        }
+      ],
+      "isFeatured": false,
+      "isBestSeller": false,
+      "isNewArrival": true,
+      "isActive": true,
+      "tags": [
+        "vetiver",
+        "fresh woody"
+      ],
+      "createdAt": "2026-02-10T16:00:00.000Z"
+    },
+    {
+      "id": "prod-perf-women-1",
+      "slug": "rose-damascena-doree-parfum",
+      "name": "Rose Damascéna Dorée Extrait",
+      "brand": "Velvet & Amber",
+      "categoryId": "cat-fragrance",
+      "subcategoryId": "sub-ladies-perfumes",
+      "description": "An intoxicating homage to nocturnal Grasse. Hand-harvested May rose infused with golden champagne accord, powdery orris butter, and soft cashmere musk.",
+      "specifications": {
+        "Concentration": "Extrait de Parfum (28%)",
+        "Top Notes": "Champagne Accord, Litchi, Mandarin",
+        "Heart Notes": "May Rose Absolute, Florentine Orris, Peony",
+        "Base Notes": "White Amber, Cashmere Musk, Vanilla Orchid"
+      },
+      "price": 28900,
+      "discountPrice": 25075,
+      "rating": 4.9,
+      "reviewCount": 0,
+      "stock": 14,
+      "images": [
+        "/src/assets/images/cat_fragrance_1796668628678.jpg",
+        "/src/assets/images/cat_fragrance_1796668628678.jpg"
+      ],
+      "variants": [
+        {
+          "id": "volume",
+          "name": "Volume",
+          "options": [
+            "50 ml / 1.7 fl oz",
+            "100 ml / 3.4 fl oz"
+          ]
+        }
+      ],
+      "isFeatured": true,
+      "isBestSeller": true,
+      "isNewArrival": false,
+      "isActive": true,
+      "tags": [
+        "rose",
+        "ladies perfume",
+        "luxury"
+      ],
+      "createdAt": "2026-01-20T11:00:00.000Z"
+    },
+    {
+      "id": "prod-perf-women-2",
+      "slug": "soleil-blanc-vanille-pure",
+      "name": "Fleur Blanche & Ambre Solaire",
+      "brand": "Aura Botanica",
+      "categoryId": "cat-fragrance",
+      "subcategoryId": "sub-ladies-perfumes",
+      "description": "A luminous solar floral capturing sun-drenched jasmine sambac, creamy ylang-ylang, and golden coconut nectar floating atop salted amber.",
+      "specifications": {
+        "Concentration": "Eau de Parfum (20%)",
+        "Top Notes": "Bergamot, Pistachio, Cardamom",
+        "Heart Notes": "Ylang-Ylang, Jasmine Sambac, Tuberose",
+        "Base Notes": "Amber, Tonka Bean, Coconut Milk"
+      },
+      "price": 20825,
+      "rating": 4.9,
+      "reviewCount": 0,
+      "stock": 16,
+      "images": [
+        "/src/assets/images/cat_fragrance_1796668628678.jpg"
+      ],
+      "variants": [
+        {
+          "id": "volume",
+          "name": "Volume",
+          "options": [
+            "50 ml",
+            "100 ml"
+          ]
+        }
+      ],
+      "isFeatured": false,
+      "isBestSeller": false,
+      "isNewArrival": true,
+      "isActive": true,
+      "tags": [
+        "floral",
+        "amber",
+        "solar"
+      ],
+      "createdAt": "2026-02-12T15:00:00.000Z"
+    },
+    {
+      "id": "prod-deo-1",
+      "slug": "botanical-cedar-mineral-deodorant",
+      "name": "Cedar & Vetiver Natural Deodorant Stick",
+      "brand": "Aura Botanica",
+      "categoryId": "cat-fragrance",
+      "subcategoryId": "sub-mens-deodorants",
+      "description": "Aluminum-free and baking soda-free formula powered by bio-fermented enzymes and arrowroot. Glides smoothly with a subtle finish of cedar, vetiver, and sage.",
+      "specifications": {
+        "Formula": "100% Plant-Derived, Aluminum-Free",
+        "Duration": "24-Hour Clean Odor Neutralization",
+        "Finish": "Clear, Non-Staining Gel-Stick",
+        "Volume": "75 g / 2.6 oz"
+      },
+      "price": 4080,
+      "discountPrice": 3570,
+      "rating": 4.8,
+      "reviewCount": 0,
+      "stock": 45,
+      "images": [
+        "/src/assets/images/cat_fragrance_1796668628678.jpg"
+      ],
+      "variants": [
+        {
+          "id": "pack",
+          "name": "Quantity",
+          "options": [
+            "Single Stick (75g)",
+            "Duo Pack (2 x 75g)"
+          ]
+        }
+      ],
+      "isFeatured": true,
+      "isBestSeller": false,
+      "isNewArrival": false,
+      "isActive": true,
+      "tags": [
+        "deodorant",
+        "botanical",
+        "aluminum-free"
+      ],
+      "createdAt": "2026-01-22T08:00:00.000Z"
+    },
+    {
+      "id": "prod-deo-2",
+      "slug": "bergamot-eucalyptus-refreshing-deo",
+      "name": "Bergamot & French Eucalyptus Deodorant",
+      "brand": "Aura Botanica",
+      "categoryId": "cat-fragrance",
+      "subcategoryId": "sub-mens-deodorants",
+      "description": "Invigorating Mediterranean bergamot blended with crisp eucalyptus and green tea polyphenols for sensitive underarms seeking supreme freshness.",
+      "specifications": {
+        "Scent": "Citrus Herbaceous",
+        "Sensitivity": "Dermatologist Tested for Sensitive Skin",
+        "Volume": "75 g"
+      },
+      "price": 3910,
+      "rating": 4.7,
+      "reviewCount": 0,
+      "stock": 35,
+      "images": [
+        "/src/assets/images/cat_fragrance_1796668628678.jpg"
+      ],
+      "variants": [
+        {
+          "id": "pack",
+          "name": "Selection",
+          "options": [
+            "Standard Stick",
+            "Refill Duo"
+          ]
+        }
+      ],
+      "isFeatured": false,
+      "isBestSeller": false,
+      "isNewArrival": true,
+      "isActive": true,
+      "tags": [
+        "deodorant",
+        "sensitive skin"
+      ],
+      "createdAt": "2026-02-05T10:00:00.000Z"
+    },
+    {
+      "id": "prod-diaper-child-1",
+      "slug": "purecuddle-ultra-soft-bamboo-infant-diapers",
+      "name": "PureCuddle Bamboo Cloud Infant Diapers",
+      "brand": "PureCuddle Baby",
+      "categoryId": "cat-personal-care",
+      "subcategoryId": "sub-childrens-diapers",
+      "description": "Crafted with 100% unbleached organic bamboo topsheet and super-absorbent plant core. Features wetness indicator, 3D contour leak barriers, and silky elastic waistband.",
+      "specifications": {
+        "Materials": "100% Certified Organic Bamboo & FSC Fluff Pulp",
+        "Certifications": "OEKO-TEX Standard 100, Dermatest Excellent",
+        "Protection": "Up to 12 Hours Overnight Dryness",
+        "Hypoallergenic": "Zero chlorine, phthalates, parabens, or synthetic fragrance"
+      },
+      "price": 5525,
+      "discountPrice": 4675,
+      "rating": 4.9,
+      "reviewCount": 0,
+      "stock": 80,
+      "images": [
+        "/src/assets/images/cat_personal_care_1796668629476.jpg",
+        "/src/assets/images/cat_personal_care_1796668629476.jpg"
+      ],
+      "variants": [
+        {
+          "id": "size",
+          "name": "Diaper Size",
+          "options": [
+            "Newborn (<10 lbs / 72ct)",
+            "Size 1 (8-14 lbs / 68ct)",
+            "Size 2 (12-18 lbs / 64ct)",
+            "Size 3 (16-28 lbs / 58ct)"
+          ]
+        }
+      ],
+      "isFeatured": true,
+      "isBestSeller": true,
+      "isNewArrival": false,
+      "isActive": true,
+      "tags": [
+        "baby diapers",
+        "organic bamboo",
+        "hypoallergenic"
+      ],
+      "createdAt": "2026-01-18T10:00:00.000Z"
+    },
+    {
+      "id": "prod-diaper-child-2",
+      "slug": "purecuddle-training-pull-up-pants",
+      "name": "PureCuddle Ultra-Flex Training Pants",
+      "brand": "PureCuddle Baby",
+      "categoryId": "cat-personal-care",
+      "subcategoryId": "sub-childrens-diapers",
+      "description": "360-degree stretch comfort band designed for growing toddlers learning independence. Ultra-soft breathable outer cover protects delicate skin from irritation.",
+      "specifications": {
+        "Fit": "Pull-up easy slip with tear-away sides",
+        "Absorbency": "Dual core channeled rapid dispersion",
+        "Count": "52 Pull-ups per Pack"
+      },
+      "price": 4930,
+      "rating": 4.8,
+      "reviewCount": 0,
+      "stock": 60,
+      "images": [
+        "/src/assets/images/cat_personal_care_1796668629476.jpg"
+      ],
+      "variants": [
+        {
+          "id": "size",
+          "name": "Size",
+          "options": [
+            "2T-3T (18-34 lbs)",
+            "3T-4T (32-40 lbs)",
+            "4T-5T (38+ lbs)"
+          ]
+        }
+      ],
+      "isFeatured": false,
+      "isBestSeller": false,
+      "isNewArrival": true,
+      "isActive": true,
+      "tags": [
+        "toddler",
+        "pull-up diapers"
+      ],
+      "createdAt": "2026-02-15T12:00:00.000Z"
+    },
+    {
+      "id": "prod-diaper-adult-1",
+      "slug": "serenecare-maximum-absorbency-briefs",
+      "name": "SereneCare Pure Discreet Protective Briefs",
+      "brand": "SereneCare Pure",
+      "categoryId": "cat-personal-care",
+      "subcategoryId": "sub-adult-diapers",
+      "description": "Elevated dignity and supreme security. Designed with whisper-quiet, dermatological micro-breathable fabric, multi-layer rapid SAP lock, and antimicrobial odor neutralizing barrier.",
+      "specifications": {
+        "Absorbency Level": "Maximum Overnight (Up to 2,800 ml)",
+        "Fabric": "Cotton-touch silent breathable backing",
+        "Odor Defense": "Bio-active odor trap technology",
+        "Fastening": "Refastenable wide micro-hook tabs"
+      },
+      "price": 6630,
+      "discountPrice": 5780,
+      "rating": 4.9,
+      "reviewCount": 0,
+      "stock": 50,
+      "images": [
+        "/src/assets/images/cat_personal_care_1796668629476.jpg",
+        "/src/assets/images/cat_personal_care_1796668629476.jpg"
+      ],
+      "variants": [
+        {
+          "id": "size",
+          "name": "Waist Size",
+          "options": [
+            "Medium (32\"-44\" / 28ct)",
+            "Large (40\"-58\" / 26ct)",
+            "X-Large (52\"-66\" / 22ct)"
+          ]
+        }
+      ],
+      "isFeatured": true,
+      "isBestSeller": true,
+      "isNewArrival": false,
+      "isActive": true,
+      "tags": [
+        "adult diapers",
+        "overnight briefs",
+        "incontinence dignity"
+      ],
+      "createdAt": "2026-01-25T11:00:00.000Z"
+    },
+    {
+      "id": "prod-diaper-adult-2",
+      "slug": "serenecare-active-comfort-underwear",
+      "name": "SereneCare Active Slip Protective Underwear",
+      "brand": "SereneCare Pure",
+      "categoryId": "cat-personal-care",
+      "subcategoryId": "sub-adult-diapers",
+      "description": "Form-fitting pull-on design tailored for active lifestyles. Low-profile silhouette virtually undetectable under formal suits and trousers.",
+      "specifications": {
+        "Design": "Pull-on form-fitting anatomical underwear",
+        "Absorbency": "Moderate to Heavy Day/Night",
+        "Count": "30 Pull-ons per Pack"
+      },
+      "price": 5440,
+      "rating": 4.8,
+      "reviewCount": 0,
+      "stock": 40,
+      "images": [
+        "/src/assets/images/cat_personal_care_1796668629476.jpg"
+      ],
+      "variants": [
+        {
+          "id": "size",
+          "name": "Size",
+          "options": [
+            "Small/Medium (28\"-40\")",
+            "Large (38\"-50\")",
+            "X-Large (48\"-64\")"
+          ]
+        }
+      ],
+      "isFeatured": false,
+      "isBestSeller": false,
+      "isNewArrival": true,
+      "isActive": true,
+      "tags": [
+        "adult pull-on",
+        "active care"
+      ],
+      "createdAt": "2026-02-18T10:00:00.000Z"
+    }
+  ],
+  "orders": [
+    {
+      "id": "order-1",
+      "orderNumber": "KC-2026-000124",
+      "customerId": "user-customer",
+      "customerName": "Eleanor Vance",
+      "customerEmail": "customer@kagzicollection.com",
+      "customerPhone": "+1 (555) 234-8901",
+      "shippingAddress": {
+        "id": "addr-1",
+        "fullName": "Eleanor Vance",
+        "phone": "+1 (555) 234-8901",
+        "street": "742 Evergreen Terrace",
+        "apartment": "Suite 400",
+        "city": "Beverly Hills",
+        "state": "CA",
+        "postalCode": "90210",
+        "country": "United States",
+        "isDefault": true
+      },
+      "items": [
+        {
+          "productId": "prod-wallet-1",
+          "productName": "Maison Bi-Fold Full-Grain Wallet",
+          "productImage": "/src/assets/images/cat_mens_accessories_1796668629331.jpg",
+          "price": 18700,
+          "quantity": 1,
+          "selectedVariant": "Espresso Brown"
+        },
+        {
+          "productId": "prod-perf-men-1",
+          "productName": "Oud Santal Extrait de Parfum",
+          "productImage": "/src/assets/images/cat_mens_accessories_1796668629331.jpg",
+          "price": 23800,
+          "quantity": 1,
+          "selectedVariant": "100 ml / 3.4 fl oz"
+        }
+      ],
+      "subtotal": 42500,
+      "discount": 2125,
+      "couponCode": "ATELIERLUXE",
+      "shippingCost": 0,
+      "total": 40375,
+      "paymentMethod": "Luxury Card (Visa ending in 4242)",
+      "paymentStatus": "Paid",
+      "orderStatus": "Delivered",
+      "trackingNumber": "TRK-984210985",
+      "carrier": "FedEx Luxury Signature Express",
+      "timeline": [
+        {
+          "status": "Order Placed",
+          "date": "2026-02-10T14:30:00.000Z",
+          "description": "Order confirmed and payment verified."
+        },
+        {
+          "status": "Confirmed",
+          "date": "2026-02-10T14:35:00.000Z",
+          "description": "Order routed to Maison atelier for custom preparation."
+        },
+        {
+          "status": "Processing",
+          "date": "2026-02-11T09:00:00.000Z",
+          "description": "Items inspected by master artisan and tissue-wrapped."
+        },
+        {
+          "status": "Packed",
+          "date": "2026-02-11T16:00:00.000Z",
+          "description": "Enclosed in signature chocolate box with gold wax seal."
+        },
+        {
+          "status": "Shipped",
+          "date": "2026-02-12T10:15:00.000Z",
+          "description": "Handed over to courier. Tracking number generated."
+        },
+        {
+          "status": "Out for Delivery",
+          "date": "2026-02-14T08:30:00.000Z",
+          "description": "Courier vehicle out for delivery in Beverly Hills."
+        },
+        {
+          "status": "Delivered",
+          "date": "2026-02-14T13:45:00.000Z",
+          "description": "Delivered to resident and signed by Eleanor Vance."
+        }
+      ],
+      "createdAt": "2026-02-10T14:30:00.000Z"
+    },
+    {
+      "id": "order-2",
+      "orderNumber": "KC-2026-000189",
+      "customerId": "user-customer",
+      "customerName": "Eleanor Vance",
+      "customerEmail": "customer@kagzicollection.com",
+      "customerPhone": "+1 (555) 234-8901",
+      "shippingAddress": {
+        "id": "addr-1",
+        "fullName": "Eleanor Vance",
+        "phone": "+1 (555) 234-8901",
+        "street": "742 Evergreen Terrace",
+        "apartment": "Suite 400",
+        "city": "Beverly Hills",
+        "state": "CA",
+        "postalCode": "90210",
+        "country": "United States",
+        "isDefault": true
+      },
+      "items": [
+        {
+          "productId": "prod-diaper-child-1",
+          "productName": "PureCuddle Bamboo Cloud Infant Diapers",
+          "productImage": "/src/assets/images/cat_mens_accessories_1796668629331.jpg",
+          "price": 4675,
+          "quantity": 2,
+          "selectedVariant": "Size 1 (8-14 lbs / 68ct)"
+        }
+      ],
+      "subtotal": 9350,
+      "discount": 0,
+      "shippingCost": 1275,
+      "total": 10625,
+      "paymentMethod": "Apple Pay",
+      "paymentStatus": "Paid",
+      "orderStatus": "Shipped",
+      "trackingNumber": "TRK-771890241",
+      "carrier": "DHL Express Prestige",
+      "timeline": [
+        {
+          "status": "Order Placed",
+          "date": "2026-03-01T10:00:00.000Z",
+          "description": "Order confirmed and payment verified."
+        },
+        {
+          "status": "Confirmed",
+          "date": "2026-03-01T10:05:00.000Z",
+          "description": "Warehouse priority dispatch assigned."
+        },
+        {
+          "status": "Processing",
+          "date": "2026-03-01T11:00:00.000Z",
+          "description": "Quality verification passed."
+        },
+        {
+          "status": "Packed",
+          "date": "2026-03-01T15:30:00.000Z",
+          "description": "Package sealed in climate-controlled carton."
+        },
+        {
+          "status": "Shipped",
+          "date": "2026-03-02T08:00:00.000Z",
+          "description": "Departed regional distribution center in transit."
+        }
+      ],
+      "createdAt": "2026-03-01T10:00:00.000Z"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "rev-1",
+      "type": "product",
+      "productId": "prod-wallet-1",
+      "productName": "Maison Bi-Fold Full-Grain Wallet",
+      "userId": "user-customer",
+      "userName": "Eleanor Vance",
+      "userEmail": "customer@kagzicollection.com",
+      "rating": 5,
+      "title": "Exquisite leather craftsmanship and refined patina",
+      "comment": "The grain of the Tuscan calfskin is magnificent. It arrived in an embossed rigid box with a linen dustbag and smells intoxicatingly rich. Fits smoothly into formal tailoring.",
+      "isVerifiedPurchase": true,
+      "createdAt": "2026-02-16T19:00:00.000Z"
+    },
+    {
+      "id": "rev-2",
+      "type": "product",
+      "productId": "prod-perf-men-1",
+      "productName": "Oud Santal Extrait de Parfum",
+      "userId": "user-customer",
+      "userName": "Eleanor Vance",
+      "userEmail": "customer@kagzicollection.com",
+      "rating": 5,
+      "title": "Sublime silage and regal sophistication",
+      "comment": "An extraordinary composition. The smoky cardamom opening transitions into the smoothest cream sandalwood and authentic oud. Lasted well past 14 hours on my coat.",
+      "isVerifiedPurchase": true,
+      "createdAt": "2026-02-17T11:20:00.000Z"
+    },
+    {
+      "id": "rev-store-1",
+      "type": "store",
+      "userId": "user-customer",
+      "userName": "Eleanor Vance",
+      "userEmail": "customer@kagzicollection.com",
+      "rating": 5,
+      "title": "White-glove luxury shopping at its finest",
+      "comment": "Flawless presentation, swift dispatch, and customer service that sets the gold standard for luxury online boutiques. I will certainly be returning.",
+      "isVerifiedPurchase": true,
+      "createdAt": "2026-02-18T14:10:00.000Z",
+      "authorTitle": "Creative Director"
+    },
+    {
+      "id": "rev-store-2",
+      "type": "store",
+      "userId": "user-customer-2",
+      "userName": "Aarav Mehta",
+      "authorTitle": "Architect",
+      "rating": 5,
+      "title": "Silent proportion in every detail",
+      "comment": "From vegetable-tanned leather carry to Eau Obsidienne, every piece arrived in crisp gallery packaging with effortless polish.",
+      "isVerifiedPurchase": true,
+      "createdAt": "2026-02-22T11:45:00.000Z"
+    },
+    {
+      "id": "rev-store-3",
+      "type": "store",
+      "userId": "user-customer-3",
+      "userName": "Meera Kapoor",
+      "authorTitle": "Verified Patron",
+      "rating": 5,
+      "title": "Unmatched restraint and courier precision",
+      "comment": "From daily leather essentials to gifting editions, Kagzi Collection transformed how I curate understated luxury.",
+      "isVerifiedPurchase": true,
+      "createdAt": "2026-02-25T16:20:00.000Z"
+    }
+  ],
+  "cart": {
+    "user-customer": []
+  },
+  "wishlist": {
+    "user-customer": [
+      "prod-perf-women-1",
+      "prod-belt-1"
+    ]
+  },
+  "heroSlides": [
+    {
+      "id": "hero-1",
+      "type": "image",
+      "mediaUrl": "/src/assets/images/hero_leather_editorial_1796668629176.jpg",
+      "eyebrow": "Architectural Leather Edit · 2026",
+      "title": "Refined Essentials",
+      "subtitle": "Hand-burnished Tuscan calfskin wallets and tailored brass hardware crafted in silent proportion.",
+      "ctaLabel": "Explore Collection",
+      "ctaRoute": "shop",
+      "ctaParam": "",
+      "isActive": true,
+      "order": 1
+    },
+    {
+      "id": "hero-2",
+      "type": "image",
+      "mediaUrl": "/src/assets/images/hero_fragrance_editorial_1796668629141.jpg",
+      "eyebrow": "Maison Haute Parfumerie",
+      "title": "Eau Obsidienne",
+      "subtitle": "Micro-batch extraits distilled in Grasse with aged Cambodian oud, smoked vetiver, and white amber.",
+      "ctaLabel": "Discover Fragrance",
+      "ctaRoute": "category",
+      "ctaParam": "fragrance",
+      "isActive": true,
+      "order": 2
+    },
+    {
+      "id": "hero-3",
+      "type": "video",
+      "mediaUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+      "posterUrl": "/src/assets/images/editorial_craftsmanship_1796668629133.jpg",
+      "eyebrow": "Atelier Film · Savoir-Faire",
+      "title": "Architectural Silence",
+      "subtitle": "Inside our Parisian studio where raw botanical essences and fine leather meet minimalist precision.",
+      "ctaLabel": "Shop Men’s Accessories",
+      "ctaRoute": "category",
+      "ctaParam": "mens-accessories",
+      "isActive": true,
+      "order": 3
+    }
+  ],
+  "coupons": [
+    {
+      "id": "coup-1",
+      "code": "KAGZILUXE",
+      "description": "Maison complimentary privilege reduction (10% off)",
+      "discountPercent": 10,
+      "minOrderAmount": 0,
+      "validFrom": "2026-11-30",
+      "validUntil": "2027-03-07",
+      "isActive": true,
+      "createdAt": "2026-12-07T18:47:11.189Z"
+    },
+    {
+      "id": "coup-2",
+      "code": "WELCOME15",
+      "description": "First acquisition privilege (15% off orders over ₹5,000)",
+      "discountPercent": 15,
+      "minOrderAmount": 5000,
+      "validFrom": "2026-11-30",
+      "validUntil": "2027-03-07",
+      "isActive": true,
+      "createdAt": "2026-12-07T18:47:11.189Z"
+    }
+  ],
+  "salesCampaigns": [
+    {
+      "id": "sale-1",
+      "name": "Private Archive Seasonal Privilege",
+      "description": "Limited seasonal privilege across select fragrances.",
+      "discountPercent": 10,
+      "targetType": "category",
+      "targetId": "cat-fragrance",
+      "validFrom": "2026-12-05",
+      "validUntil": "2027-01-21",
+      "isActive": false,
+      "createdAt": "2026-12-07T18:47:11.190Z"
+    }
+  ],
+  "complaints": [
+    {
+      "id": "care-1",
+      "ticketNumber": "KC-CARE-1001",
+      "customerName": "Eleanor Vance",
+      "customerEmail": "customer@kagzicollection.com",
+      "orderNumber": "KC-2026-000189",
+      "subject": "Gift wrapping request for courier dispatch",
+      "message": "Could my upcoming shipment be enclosed in matte black architectural linen wrapping without a price invoice inside?",
+      "status": "Resolved",
+      "adminReply": "Certainly, Madam Vance. Our fulfillment atelier has enclosed your parcel in signature noir linen wrapping with a blind gift card.",
+      "repliedAt": "2026-12-06T18:47:11.190Z",
+      "repliedBy": "Kagzi Concierge Admin",
+      "createdAt": "2026-12-05T18:47:11.190Z"
+    }
+  ],
+  "maintenance": {
+    "enabled": false,
+    "message": "Kagzi Collection is currently curating the next seasonal archive. Our boutique will reopen shortly.",
+    "endsAt": null,
+    "updatedAt": "2026-12-07T18:47:11.190Z"
+  },
+  "visitors": {
+    "totalVisits": 149,
+    "todayVisits": 31,
+    "todayDate": "2026-12-07",
+    "dailyHistory": [
+      {
+        "date": "2026-12-01",
+        "visits": 18
+      },
+      {
+        "date": "2026-12-02",
+        "visits": 29
+      },
+      {
+        "date": "2026-12-03",
+        "visits": 40
+      },
+      {
+        "date": "2026-12-04",
+        "visits": 24
+      },
+      {
+        "date": "2026-12-05",
+        "visits": 35
+      },
+      {
+        "date": "2026-12-06",
+        "visits": 19
+      },
+      {
+        "date": "2026-12-07",
+        "visits": 31
+      }
+    ],
+    "uniqueSessions": [
+      "vis-1796669317630-lcfoqnuj"
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "How do I track my Kagzi Collection order live?",
+      "answer": "Every acquisition receives a unique Order ID (for example, KC-2026-000189). Open the Track Order page from the top navigation bar and enter your Order ID to view live dispatch updates directly from our studio.",
+      "category": "Orders & Delivery",
+      "askedByName": "Kagzi Collection Concierge",
+      "status": "Answered",
+      "repliedBy": "Kagzi Collection Concierge",
+      "repliedAt": "2026-12-02T19:11:48.297Z",
+      "createdAt": "2026-12-01T19:11:48.297Z"
+    },
+    {
+      "id": "faq-2",
+      "question": "What is the threshold for complimentary courier delivery in INR?",
+      "answer": "All orders of ₹5,000 or more qualify for complimentary insured white-glove courier delivery across India and international destinations. Orders below ₹5,000 carry a flat ₹250 courier fee.",
+      "category": "Orders & Delivery",
+      "askedByName": "Kagzi Collection Concierge",
+      "status": "Answered",
+      "repliedBy": "Kagzi Collection Concierge",
+      "repliedAt": "2026-12-03T19:11:48.297Z",
+      "createdAt": "2026-12-02T19:11:48.297Z"
+    },
+    {
+      "id": "faq-3",
+      "question": "How are fragrances packaged to protect oil concentration during transit?",
+      "answer": "All extraits and eau de parfums are sealed inside cushioned matte-black architectural chambers with thermal insulation liners so temperature shifts never compromise top notes.",
+      "category": "Fragrance & Care",
+      "askedByName": "Aarav Mehta",
+      "status": "Answered",
+      "repliedBy": "Kagzi Maison Admin",
+      "repliedAt": "2026-12-04T19:11:48.297Z",
+      "createdAt": "2026-12-03T19:11:48.297Z"
+    },
+    {
+      "id": "faq-4",
+      "question": "How do seasonal sales and privilege coupon codes work?",
+      "answer": "Active promotional codes (such as KAGZILUXE or WELCOME15) can be entered inside your Shopping Bag drawer or during checkout. Active seasonal campaigns automatically appear on eligible pieces.",
+      "category": "Promotions & Pricing",
+      "askedByName": "Kagzi Collection Concierge",
+      "status": "Answered",
+      "repliedBy": "Kagzi Collection Concierge",
+      "repliedAt": "2026-12-05T19:11:48.297Z",
+      "createdAt": "2026-12-04T19:11:48.297Z"
+    },
+    {
+      "id": "faq-5",
+      "question": "What is your return and order cancellation policy?",
+      "answer": "Orders can be requested for cancellation prior to dispatch directly on the Track Order page. Unopened leather goods, fragrances, and sealed personal care packs are eligible for a 30-day return.",
+      "category": "Returns & Exchanges",
+      "askedByName": "Kagzi Collection Concierge",
+      "status": "Answered",
+      "repliedBy": "Kagzi Collection Concierge",
+      "repliedAt": "2026-12-06T19:11:48.297Z",
+      "createdAt": "2026-12-05T19:11:48.297Z"
+    }
+  ],
+  "currencyMigratedToInr": true,
+  "storeReviewsSeeded": true
+}

@@ -1,0 +1,126 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+}
+
+/* ==========================================================================
+   KAGZI COLLECTION — MODERN NOIR (Minimalist Architectural Luxury)
+   ========================================================================== */
+
+:root {
+  --noir-bg: #FFFFFF;
+  --noir-surface: #FAFAFA;
+  --noir-ink: #09090B;
+  --noir-muted: #71717A;
+  --noir-border: #E4E4E7;
+  --noir-border-strong: #09090B;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--noir-bg);
+  color: var(--noir-ink);
+}
+
+body {
+  background-color: var(--noir-bg);
+  color: var(--noir-ink);
+  font-family: var(--font-sans);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Crisp Modern Noir Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FAFAFA;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D4D4D8;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #09090B;
+}
+
+/* ==========================================================================
+   ARCHITECTURAL MOTION & MICRO-INTERACTIONS
+   ========================================================================== */
+
+@keyframes noirFadeUp {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 18px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes noirFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes noirDropdown {
+  from {
+    opacity: 0;
+    transform: translate3d(0, -6px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes noirHeroZoom {
+  from {
+    transform: scale(1.06);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+
+.animate-noir-up {
+  animation: noirFadeUp 0.65s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-noir-fade {
+  animation: noirFadeIn 0.35s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-noir-dropdown {
+  animation: noirDropdown 0.22s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-hero-zoom {
+  animation: noirHeroZoom 7s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-noir-up,
+  .animate-noir-fade,
+  .animate-noir-dropdown,
+  .animate-hero-zoom {
+    animation: none !important;
+  }
+}
+

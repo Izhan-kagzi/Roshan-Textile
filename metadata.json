@@ -1,0 +1,6 @@
+{
+  "name": "Kagzi Collection",
+  "description": "Kagzi Collection - Premium lifestyle luxury e-commerce maison specializing in fine leather goods, artisan fragrances, and elevated personal care.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
